@@ -213,9 +213,6 @@ window.WAH_IMAGES = {
   "1954": {
     "hero": "https://whatahotel.com/content/hotels/1954/RCBALHAR_00015_conversion.jpg"
   },
-  "1970": {
-    "hero": "https://whatahotel.com/content/hotels/1970/intercontinental-bora-bora-4022945818-2x1.jpg"
-  },
   "1996": {
     "hero": "https://www.whatahotel.com/content/hotels/1996/Pink.jpg"
   },
@@ -317,9 +314,6 @@ window.WAH_IMAGES = {
   },
   "2513": {
     "hero": "https://whatahotel.com/content/hotels/2513/napasai.jpg"
-  },
-  "2520": {
-    "hero": "https://whatahotel.com/content/hotels/2520/gjh.jpg"
   },
   "2539": {
     "hero": "https://www.whatahotel.com/content/hotels/2539/miaxr-suite-1885-hor-clsc.jpg"
@@ -473,9 +467,6 @@ window.WAH_IMAGES = {
   },
   "3360": {
     "hero": "https://whatahotel.com/content/hotels/3360/Elounda.jpg"
-  },
-  "3362": {
-    "hero": "https://whatahotel.com/content/hotels/3362/intercontinental-koh-samui-4060171755-2x1.jpg"
   },
   "3371": {
     "hero": "https://whatahotel.com/content/hotels/3371/BODRUM-STEAKHOUSE_.jpg"
@@ -836,9 +827,6 @@ window.WAH_IMAGES = {
   },
   "6402": {
     "hero": "https://whatahotel.com/content/hotels/6402/EDIDR-P0037-Castle-Facade.4x3.jpg"
-  },
-  "6412": {
-    "hero": "https://whatahotel.com/content/hotels/6412/1-Hotel-Pool-Rooftop-Lounge-01.jpeg"
   },
   "6423": {
     "hero": "https://whatahotel.com/content/hotels/6423/roatan.jpg"

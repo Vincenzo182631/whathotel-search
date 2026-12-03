@@ -1,8 +1,8 @@
 # WhataHotel! Homes — full collection
 
-> Every property on https://pro.whatahotel.com/homes (379 total): 337 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-11-24 from the page data.
+> Every property on https://pro.whatahotel.com/homes (375 total): 333 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-03 from the page data.
 
-## North America (96)
+## North America (94)
 
 ### Canada
 
@@ -12,7 +12,6 @@
 
 ### United States
 
-- [1 Hotel South Beach](https://whatahotel.com/hotels/6412/1-hotel-south-beach.html): South Beach, Miami, United States — 1 Hotels
 - [Amrit Ocean Resort](https://whatahotel.com/hotels/4233/amrit-ocean-resort-.html): Singer Island, United States — Preferred
 - [Andaz Maui at Wailea Villas](https://whatahotel.com/hotels/2706/andaz-maui-at-wailea.html): Maui, United States — Hyatt
 - [Andaz Scottsdale Resort & Spa](https://whatahotel.com/hotels/3231/andaz-scottsdale-resort-spa.html): Scottsdale, United States — Hyatt
@@ -26,7 +25,6 @@
 - [EAST Miami](https://whatahotel.com/hotels/3149/east-miami.html): Brickell, Miami, United States — Preferred
 - [Edgewood Tahoe Resort](https://whatahotel.com/hotels/3530/edgewood-tahoe-resort.html): Lake Tahoe, United States — Signature Collection
 - [Fairmont Heritage Place Franz Klammer Lodge](https://whatahotel.com/hotels/6692/fairmont-heritage-place-franz-klammer-lodge.html): Telluride, United States — Fairmont
-- [Fairmont Heritage Place, Ghirardelli Sq.](https://whatahotel.com/hotels/2520/fairmont-heritage-place-ghirardelli-sq-.html): San Francisco, United States — Fairmont
 - [Fairmont Kea Lani, Maui](https://whatahotel.com/hotels/1223/fairmont-kea-lani-maui.html): Maui, United States — Fairmont
 - [Fairmont Miramar Hotel & Bungalows](https://whatahotel.com/hotels/2133/fairmont-miramar-hotel-bungalows-.html): Los Angeles, United States — Fairmont
 - [Four Seasons Aviara Residence Club](https://whatahotel.com/hotels/2543/four-seasons-aviara-residence-club.html): San Diego, Aviara, United States — Four Seasons
@@ -406,7 +404,7 @@
 - [Grosvenor House Suites](https://whatahotel.com/hotels/7169/grosvenor-house-suites.html): London, United Kingdom — Preferred
 - [Mandarin Oriental Mayfair, London](https://whatahotel.com/hotels/7046/mandarin-oriental-mayfair-london.html): London, United Kingdom — Mandarin Oriental
 
-## Asia (57)
+## Asia (56)
 
 ### Cambodia
 
@@ -475,7 +473,6 @@
 - [Dinso Resort & Villas](https://whatahotel.com/hotels/6755/dinso-resort-villas.html): Phuket, Thailand — Vignette Collection
 - [Four Seasons Resort Chiang Mai](https://whatahotel.com/hotels/1389/four-seasons-resort-chiang-mai.html): Chiang Mai, Thailand — Four Seasons
 - [Four Seasons Resort Koh Samui](https://whatahotel.com/hotels/1911/four-seasons-resort-koh-samui.html): Koh Samui, Thailand — Four Seasons
-- [Intercontinental Koh Samui](https://whatahotel.com/hotels/3362/intercontinental-koh-samui.html): Koh Samui, Thailand — InterContinental
 - [JW Marriott Khao Lak Resort & Spa](https://whatahotel.com/hotels/3723/jw-marriott-khao-lak-resort-spa.html): Khao Lak, Thailand — JW Marriott
 - [JW Marriott Phuket Resort & Spa](https://whatahotel.com/hotels/3725/jw-marriott-phuket-resort-spa.html): Phuket, Thailand — JW Marriott
 - [Mandarin Oriental, Bangkok](https://whatahotel.com/hotels/1045/mandarin-oriental-bangkok-.html): Bangkok, Thailand — Mandarin Oriental
@@ -550,7 +547,7 @@
 - [The Abu Dhabi EDITION](https://whatahotel.com/hotels/3468/the-abu-dhabi-edition.html): Abu Dhabi, United Arab Emirates — EDITION
 - [The Biltmore Hotel Villas](https://whatahotel.com/hotels/7006/the-biltmore-hotel-villas.html): Dubai, United Arab Emirates — Leading Hotels of the World
 
-## Pacific & Indian Ocean (15)
+## Pacific & Indian Ocean (14)
 
 ### Australia
 
@@ -565,7 +562,6 @@
 ### French Polynesia
 
 - [Four Seasons Resort Bora Bora](https://whatahotel.com/hotels/2280/four-seasons-resort-bora-bora.html): Bora Bora, French Polynesia — Four Seasons
-- [InterContinental Bora Bora & Thalasso](https://whatahotel.com/hotels/1970/intercontinental-bora-bora-thalasso-.html): Bora Bora, French Polynesia — InterContinental
 - [Le Taha'a Island Resort & Spa](https://whatahotel.com/hotels/1346/le-taha-a-island-resort-spa.html): Taha'a, French Polynesia — Relais & Châteaux
 - [The Brando](https://whatahotel.com/hotels/2987/the-brando.html): Papeete, French Polynesia — Signature Collection
 

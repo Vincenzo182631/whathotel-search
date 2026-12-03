@@ -24,7 +24,16 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..");
 const OUT = join(root, "assets", "js", "data.js");
 
-const source = JSON.parse(readFileSync(join(__dirname, "source-homes.json"), "utf8"));
+/* Properties WhataHotel! has removed because they are no longer part of any
+   program. They stay off this page even if the source list still has them. */
+const REMOVED = new Set([
+  6412, // 1 Hotel South Beach, Miami
+  2520, // Fairmont Heritage Place, Ghirardelli Square, San Francisco
+  1970, // InterContinental Bora Bora & Thalasso
+  3362, // InterContinental Koh Samui
+]);
+const source = JSON.parse(readFileSync(join(__dirname, "source-homes.json"), "utf8"))
+  .filter((s) => !REMOVED.has(Number(s.id)));
 
 /* ---- Region: derived from the property's real country (geography, not names) ---- */
 const REGION_OF = {

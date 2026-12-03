@@ -20,7 +20,7 @@ window.WAH_REGIONS = [
     "label": "North America",
     "blurb": "Villas, residences & estates across the U.S. and Canada.",
     "scene": "mountain",
-    "count": 96
+    "count": 94
   },
   {
     "key": "latam-caribbean",
@@ -41,7 +41,7 @@ window.WAH_REGIONS = [
     "label": "Asia",
     "blurb": "Private pool villas & residences across Southeast Asia and beyond.",
     "scene": "tropical",
-    "count": 54
+    "count": 53
   },
   {
     "key": "mea",
@@ -55,7 +55,7 @@ window.WAH_REGIONS = [
     "label": "Pacific & Indian Ocean",
     "blurb": "Overwater villas & island residences on remote lagoons.",
     "scene": "beach",
-    "count": 15
+    "count": 14
   }
 ];
 window.WAH_BRANDS = [
@@ -120,15 +120,15 @@ window.WAH_BRANDS = [
     "count": 7
   },
   {
-    "label": "Fairmont",
-    "count": 7
-  },
-  {
     "label": "Raffles",
     "count": 7
   },
   {
     "label": "Autograph Collection",
+    "count": 6
+  },
+  {
+    "label": "Fairmont",
     "count": 6
   },
   {
@@ -160,10 +160,6 @@ window.WAH_BRANDS = [
     "count": 5
   },
   {
-    "label": "InterContinental",
-    "count": 4
-  },
-  {
     "label": "Marriott",
     "count": 4
   },
@@ -192,6 +188,10 @@ window.WAH_BRANDS = [
     "count": 2
   },
   {
+    "label": "InterContinental",
+    "count": 2
+  },
+  {
     "label": "Kimpton",
     "count": 2
   },
@@ -202,10 +202,6 @@ window.WAH_BRANDS = [
   {
     "label": "Viceroy",
     "count": 2
-  },
-  {
-    "label": "1 Hotels",
-    "count": 1
   },
   {
     "label": "Accor",
@@ -417,21 +413,6 @@ window.WAH_PROPERTIES = [
     "scene": "countryside",
     "blurb": "In Florence, Italy.",
     "featured": true
-  },
-  {
-    "id": 6412,
-    "url": "https://whatahotel.com/hotels/6412/1-hotel-south-beach.html",
-    "name": "1 Hotel South Beach",
-    "loc": "South Beach, Miami, United States",
-    "city": "South Beach, Miami",
-    "country": "United States",
-    "region": "North America",
-    "regionKey": "north-america",
-    "collection": "1 Hotel",
-    "brand": "1 Hotels",
-    "scene": "beach",
-    "blurb": "In South Beach, Miami, United States.",
-    "featured": false
   },
   {
     "id": 6722,
@@ -1424,21 +1405,6 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
-    "id": 2520,
-    "url": "https://whatahotel.com/hotels/2520/fairmont-heritage-place-ghirardelli-sq-.html",
-    "name": "Fairmont Heritage Place, Ghirardelli Sq.",
-    "loc": "San Francisco, United States",
-    "city": "San Francisco",
-    "country": "United States",
-    "region": "North America",
-    "regionKey": "north-america",
-    "collection": "Fairmont Hotels",
-    "brand": "Fairmont",
-    "scene": "city",
-    "blurb": "In San Francisco, United States.",
-    "featured": false
-  },
-  {
     "id": 1223,
     "url": "https://whatahotel.com/hotels/1223/fairmont-kea-lani-maui.html",
     "name": "Fairmont Kea Lani, Maui",
@@ -2235,21 +2201,6 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
-    "id": 1970,
-    "url": "https://whatahotel.com/hotels/1970/intercontinental-bora-bora-thalasso-.html",
-    "name": "InterContinental Bora Bora & Thalasso",
-    "loc": "Bora Bora, French Polynesia",
-    "city": "Bora Bora",
-    "country": "French Polynesia",
-    "region": "Pacific & Indian Ocean",
-    "regionKey": "pacific",
-    "collection": "InterContinental Hotels & Resorts",
-    "brand": "InterContinental",
-    "scene": "tropical",
-    "blurb": "In Bora Bora, French Polynesia.",
-    "featured": false
-  },
-  {
     "id": 3609,
     "url": "https://whatahotel.com/hotels/3609/intercontinental-hayman-island-resort.html",
     "name": "InterContinental Hayman Island Resort",
@@ -2262,21 +2213,6 @@ window.WAH_PROPERTIES = [
     "brand": "InterContinental",
     "scene": "tropical",
     "blurb": "In Hayman Island, Australia.",
-    "featured": false
-  },
-  {
-    "id": 3362,
-    "url": "https://whatahotel.com/hotels/3362/intercontinental-koh-samui.html",
-    "name": "Intercontinental Koh Samui",
-    "loc": "Koh Samui, Thailand",
-    "city": "Koh Samui",
-    "country": "Thailand",
-    "region": "Asia",
-    "regionKey": "asia",
-    "collection": "InterContinental Hotels & Resorts",
-    "brand": "InterContinental",
-    "scene": "tropical",
-    "blurb": "In Koh Samui, Thailand.",
     "featured": false
   },
   {
