@@ -828,6 +828,9 @@ window.WAH_IMAGES = {
   "6402": {
     "hero": "https://whatahotel.com/content/hotels/6402/EDIDR-P0037-Castle-Facade.4x3.jpg"
   },
+  "6412": {
+    "hero": "https://whatahotel.com/content/hotels/6412/1-Hotel-Pool-Rooftop-Lounge-01.jpeg"
+  },
   "6423": {
     "hero": "https://whatahotel.com/content/hotels/6423/roatan.jpg"
   },

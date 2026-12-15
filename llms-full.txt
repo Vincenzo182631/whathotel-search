@@ -1,8 +1,8 @@
 # WhataHotel! Homes — full collection
 
-> Every property on https://pro.whatahotel.com/homes (375 total): 333 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-03 from the page data.
+> Every property on https://pro.whatahotel.com/homes (376 total): 334 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-15 from the page data.
 
-## North America (94)
+## North America (95)
 
 ### Canada
 
@@ -12,6 +12,7 @@
 
 ### United States
 
+- [1 Hotel South Beach](https://whatahotel.com/hotels/6412/1-hotel-south-beach.html): South Beach, Miami, United States — 1 Hotels
 - [Amrit Ocean Resort](https://whatahotel.com/hotels/4233/amrit-ocean-resort-.html): Singer Island, United States — Preferred
 - [Andaz Maui at Wailea Villas](https://whatahotel.com/hotels/2706/andaz-maui-at-wailea.html): Maui, United States — Hyatt
 - [Andaz Scottsdale Resort & Spa](https://whatahotel.com/hotels/3231/andaz-scottsdale-resort-spa.html): Scottsdale, United States — Hyatt

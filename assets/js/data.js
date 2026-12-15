@@ -20,7 +20,7 @@ window.WAH_REGIONS = [
     "label": "North America",
     "blurb": "Villas, residences & estates across the U.S. and Canada.",
     "scene": "mountain",
-    "count": 94
+    "count": 95
   },
   {
     "key": "latam-caribbean",
@@ -202,6 +202,10 @@ window.WAH_BRANDS = [
   {
     "label": "Viceroy",
     "count": 2
+  },
+  {
+    "label": "1 Hotels",
+    "count": 1
   },
   {
     "label": "Accor",
@@ -413,6 +417,21 @@ window.WAH_PROPERTIES = [
     "scene": "countryside",
     "blurb": "In Florence, Italy.",
     "featured": true
+  },
+  {
+    "id": 6412,
+    "url": "https://whatahotel.com/hotels/6412/1-hotel-south-beach.html",
+    "name": "1 Hotel South Beach",
+    "loc": "South Beach, Miami, United States",
+    "city": "South Beach, Miami",
+    "country": "United States",
+    "region": "North America",
+    "regionKey": "north-america",
+    "collection": "1 Hotel",
+    "brand": "1 Hotels",
+    "scene": "beach",
+    "blurb": "In South Beach, Miami, United States.",
+    "featured": false
   },
   {
     "id": 6722,
