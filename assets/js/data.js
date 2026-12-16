@@ -1931,8 +1931,7 @@ window.WAH_PROPERTIES = [
     "brand": "Signature Collection",
     "scene": "desert",
     "blurb": "In Taos, United States.",
-    "featured": false,
-    "requestOnly": true
+    "featured": false
   },
   {
     "id": 6280,
