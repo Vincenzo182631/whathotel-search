@@ -179,6 +179,11 @@ window.WAH_PETS = {
   "text": "Solaz welcomes pets with a maximum of 2 pets allowed per stay, each weighing up to 40 kilograms. A non-refundable cleaning fee of $120 USD per stay applies for guests traveling with their furry companions.",
   "src": "whatahotel"
  },
+ "3590": {
+  "ok": 1,
+  "text": "Listed in WhataHotel's Pet-Friendly Luxury Hotels collection. Pet rules are set by the hotel and can change; an advisor confirms the fee, weight limit, number of pets and room types before you book.",
+  "src": "collection"
+ },
  "3617": {
   "ok": 1,
   "text": "Pet-friendly (up to two dogs totaling 70 lbs or less, charges apply). Non-smoking property ($500 cleaning fee if violated).",

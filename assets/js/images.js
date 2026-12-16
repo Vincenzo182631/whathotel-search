@@ -243,11 +243,17 @@ window.WAH_IMAGES = {
   "2226": {
     "hero": "https://www.whatahotel.com/content/hotels/2226/boston-exterior.jpg"
   },
+  "2256": {
+    "hero": "https://www.whatahotel.com/content/hotels/2256/greenwood_05202008_501e.jpg"
+  },
   "2257": {
     "hero": "https://whatahotel.com/content/hotels/2257/the-sebastian-vail-hero.jpg"
   },
   "2262": {
     "hero": "https://whatahotel.com/content/hotels/2262/xxl_153106133.jpg"
+  },
+  "2264": {
+    "hero": "https://www.whatahotel.com/content/hotels/2264/ME_Marbella.jpg"
   },
   "2265": {
     "hero": "https://whatahotel.com/content/hotels/2265/Tuscany_VillaSantAnna_01.jpg"
@@ -513,6 +519,9 @@ window.WAH_IMAGES = {
   "3492": {
     "hero": "https://whatahotel.com/content/hotels/3492/120462476.jpg"
   },
+  "3494": {
+    "hero": "https://www.whatahotel.com/content/hotels/3494/pool_resized_good.png"
+  },
   "3497": {
     "hero": "https://whatahotel.com/content/hotels/3497/13d93ab5a36d76562fa922429470f944.jpg"
   },
@@ -527,6 +536,9 @@ window.WAH_IMAGES = {
   },
   "3577": {
     "hero": "https://whatahotel.com/content/hotels/3577/cuisinart-golf-resort-spa-0.jpg"
+  },
+  "3590": {
+    "hero": "https://www.whatahotel.com/content/hotels/3590/intercontinental-cozumel-4654464043-2x1.jpg"
   },
   "3597": {
     "hero": "https://whatahotel.com/content/hotels/3597/Amanemu_Wellness-Hero-2.jpeg"
@@ -548,6 +560,9 @@ window.WAH_IMAGES = {
   },
   "3685": {
     "hero": "https://whatahotel.com/content/hotels/3685/mountain-shadows-paradise-valley-az-2000x700.jpg"
+  },
+  "3688": {
+    "hero": "https://www.whatahotel.com/content/hotels/3688/bogls_5.jpg"
   },
   "3692": {
     "hero": "https://www.whatahotel.com/content/hotels/3692/mainbuilding1.jpg"
@@ -731,6 +746,9 @@ window.WAH_IMAGES = {
   },
   "4968": {
     "hero": "https://whatahotel.com/content/hotels/4968/00_raffles_makati.jpg"
+  },
+  "5032": {
+    "hero": "https://www.whatahotel.com/content/hotels/5032/pendry-park-city.jpg"
   },
   "5035": {
     "hero": "https://whatahotel.com/content/hotels/5035/FLL_067_original.jpg"
@@ -948,6 +966,9 @@ window.WAH_IMAGES = {
   "7006": {
     "hero": "https://www.whatahotel.com/content/hotels/7006/The_Biltmore_Night.jpg"
   },
+  "7014": {
+    "hero": "https://www.whatahotel.com/content/hotels/7014/00_St-Regis_HEADER-1440x632.jpg"
+  },
   "7046": {
     "hero": "https://www.whatahotel.com/content/hotels/7046/0_mayfair_MAS240048_74_m_gal.jpg"
   },
@@ -981,6 +1002,9 @@ window.WAH_IMAGES = {
   "7163": {
     "hero": "https://www.whatahotel.com/content/hotels/7163/du_Soleil.jpg"
   },
+  "7165": {
+    "hero": "https://www.whatahotel.com/content/hotels/7165/822353228.jpg"
+  },
   "7166": {
     "hero": "https://www.whatahotel.com/content/hotels/7166/Shebara.jpg"
   },
@@ -1004,5 +1028,11 @@ window.WAH_IMAGES = {
   },
   "7174": {
     "hero": "https://www.whatahotel.com/content/hotels/7174/Caribe-Royale_Suites_Villas.jpg"
+  },
+  "7192": {
+    "hero": "https://www.whatahotel.com/content/hotels/7192/RWBPC_Accommodation_-Premier-Duplex-Suite-with-Private-Pool-_Outdoor-Terrace-and-Pool.jpg"
+  },
+  "7196": {
+    "hero": "https://www.whatahotel.com/content/hotels/7196/images.jpeg"
   }
 };

@@ -2697,5 +2697,85 @@
   "collection": "The Signature Collection",
   "city": "Orlando and Disney World",
   "country": "United States"
+ },
+ {
+  "id": 2256,
+  "slug": "cavallo-point-the-lodge-at-the-golden-gate",
+  "name": "Cavallo Point - the Lodge at the Golden Gate",
+  "collection": "Preferred Hotels & Resorts under The Preferred Platinum Program",
+  "city": "Sausalito",
+  "country": "United States"
+ },
+ {
+  "id": 2264,
+  "slug": "me-marbella",
+  "name": "ME Marbella",
+  "collection": "Leading Hotels of the World",
+  "city": "Marbella",
+  "country": "Spain"
+ },
+ {
+  "id": 3494,
+  "slug": "faena-hotel-miami-beach",
+  "name": "Faena Hotel Miami Beach",
+  "collection": "Leading Hotels of the World",
+  "city": "Miami Beach",
+  "country": "United States"
+ },
+ {
+  "id": 3590,
+  "slug": "intercontinental-presidente-cozumel-resort-",
+  "name": "Intercontinental Presidente Cozumel Resort",
+  "collection": "InterContinental Hotels & Resorts under The IHG Destined Program",
+  "city": "Cozumel",
+  "country": "Mexico"
+ },
+ {
+  "id": 3688,
+  "slug": "93-luxury-suites-residences",
+  "name": "93 Luxury Suites & Residences",
+  "collection": "Preferred Hotels & Resorts under The Preferred Platinum Program",
+  "city": "Bogota",
+  "country": "Colombia"
+ },
+ {
+  "id": 5032,
+  "slug": "pendry-park-city",
+  "name": "Pendry Park City",
+  "collection": "The Signature Collection",
+  "city": "Park City",
+  "country": "United States"
+ },
+ {
+  "id": 7014,
+  "slug": "the-st-regis-costa-mujeres-resort-cancun",
+  "name": "The St. Regis Costa Mujeres Resort, Cancun",
+  "collection": "St. Regis Hotels & Resorts under The Marriott STARS Program",
+  "city": "Cancun",
+  "country": "Mexico"
+ },
+ {
+  "id": 7165,
+  "slug": "don-carlos-marbella",
+  "name": "Don Carlos Marbella",
+  "collection": "The Signature Collection",
+  "city": "Marbella",
+  "country": "Spain"
+ },
+ {
+  "id": 7192,
+  "slug": "rosewood-blue-palace-crete",
+  "name": "Rosewood Blue Palace Crete",
+  "collection": "Rosewood Hotels & Resorts",
+  "city": "Crete Island",
+  "country": "Greece"
+ },
+ {
+  "id": 7196,
+  "slug": "beach-enclave-turks-caicos",
+  "name": "Beach Enclave Turks & Caicos",
+  "collection": "The Signature Collection",
+  "city": "Providenciales",
+  "country": "Turks and Caicos Islands"
  }
 ]
