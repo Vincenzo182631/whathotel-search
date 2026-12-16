@@ -20,28 +20,28 @@ window.WAH_REGIONS = [
     "label": "North America",
     "blurb": "Villas, residences & estates across the U.S. and Canada.",
     "scene": "mountain",
-    "count": 96
+    "count": 98
   },
   {
     "key": "latam-caribbean",
     "label": "Latin America & Caribbean",
     "blurb": "Beachfront homes & villas across Mexico, the Caribbean and beyond.",
     "scene": "tropical",
-    "count": 89
+    "count": 92
   },
   {
     "key": "europe",
     "label": "Europe",
     "blurb": "Historic villas & residences across the Mediterranean and countryside.",
     "scene": "countryside",
-    "count": 57
+    "count": 60
   },
   {
     "key": "asia",
     "label": "Asia",
     "blurb": "Private pool villas & residences across Southeast Asia and beyond.",
     "scene": "tropical",
-    "count": 54
+    "count": 53
   },
   {
     "key": "mea",
@@ -55,13 +55,13 @@ window.WAH_REGIONS = [
     "label": "Pacific & Indian Ocean",
     "blurb": "Overwater villas & island residences on remote lagoons.",
     "scene": "beach",
-    "count": 15
+    "count": 14
   }
 ];
 window.WAH_BRANDS = [
   {
     "label": "Signature Collection",
-    "count": 37
+    "count": 40
   },
   {
     "label": "Four Seasons",
@@ -73,7 +73,7 @@ window.WAH_BRANDS = [
   },
   {
     "label": "Leading Hotels of the World",
-    "count": 21
+    "count": 23
   },
   {
     "label": "Ritz-Carlton",
@@ -81,11 +81,11 @@ window.WAH_BRANDS = [
   },
   {
     "label": "Preferred",
-    "count": 14
+    "count": 16
   },
   {
     "label": "Rosewood",
-    "count": 13
+    "count": 14
   },
   {
     "label": "Auberge Resorts",
@@ -101,7 +101,7 @@ window.WAH_BRANDS = [
   },
   {
     "label": "St. Regis",
-    "count": 9
+    "count": 10
   },
   {
     "label": "Belmond",
@@ -120,15 +120,15 @@ window.WAH_BRANDS = [
     "count": 7
   },
   {
-    "label": "Fairmont",
-    "count": 7
-  },
-  {
     "label": "Raffles",
     "count": 7
   },
   {
     "label": "Autograph Collection",
+    "count": 6
+  },
+  {
+    "label": "Fairmont",
     "count": 6
   },
   {
@@ -160,15 +160,15 @@ window.WAH_BRANDS = [
     "count": 5
   },
   {
-    "label": "InterContinental",
-    "count": 4
-  },
-  {
     "label": "Marriott",
     "count": 4
   },
   {
     "label": "Hilton",
+    "count": 3
+  },
+  {
+    "label": "InterContinental",
     "count": 3
   },
   {
@@ -446,6 +446,21 @@ window.WAH_PROPERTIES = [
     "brand": "Hyatt",
     "scene": "beach",
     "blurb": "In Ibiza, Spain.",
+    "featured": false
+  },
+  {
+    "id": 3688,
+    "url": "https://whatahotel.com/hotels/3688/93-luxury-suites-residences.html",
+    "name": "93 Luxury Suites & Residences",
+    "loc": "Bogota, Colombia",
+    "city": "Bogota",
+    "country": "Colombia",
+    "region": "Other",
+    "regionKey": "other",
+    "collection": "Preferred Hotels & Resorts",
+    "brand": "Preferred",
+    "scene": "city",
+    "blurb": "In Bogota, Colombia.",
     "featured": false
   },
   {
@@ -854,6 +869,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 7196,
+    "url": "https://whatahotel.com/hotels/7196/beach-enclave-turks-caicos.html",
+    "name": "Beach Enclave Turks & Caicos",
+    "loc": "Providenciales, Turks & Caicos",
+    "city": "Providenciales",
+    "country": "Turks & Caicos",
+    "region": "Latin America & Caribbean",
+    "regionKey": "latam-caribbean",
+    "collection": "The Signature Collection",
+    "brand": "Signature Collection",
+    "scene": "tropical",
+    "blurb": "In Providenciales, Turks & Caicos.",
+    "featured": false
+  },
+  {
     "id": 2563,
     "url": "https://whatahotel.com/hotels/2563/belmond-cap-juluca.html",
     "name": "Belmond Cap Juluca",
@@ -1109,6 +1139,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 2256,
+    "url": "https://whatahotel.com/hotels/2256/cavallo-point-the-lodge-at-the-golden-gate.html",
+    "name": "Cavallo Point - the Lodge at the Golden Gate",
+    "loc": "Sausalito, United States",
+    "city": "Sausalito",
+    "country": "United States",
+    "region": "North America",
+    "regionKey": "north-america",
+    "collection": "Preferred Hotels & Resorts",
+    "brand": "Preferred",
+    "scene": "city",
+    "blurb": "In Sausalito, United States.",
+    "featured": false
+  },
+  {
     "id": 4184,
     "url": "https://whatahotel.com/hotels/4184/chable-yucatan.html",
     "name": "Chable Yucatan",
@@ -1289,6 +1334,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 7165,
+    "url": "https://whatahotel.com/hotels/7165/don-carlos-marbella.html",
+    "name": "Don Carlos Marbella",
+    "loc": "Marbella, Spain",
+    "city": "Marbella",
+    "country": "Spain",
+    "region": "Europe",
+    "regionKey": "europe",
+    "collection": "The Signature Collection",
+    "brand": "Signature Collection",
+    "scene": "countryside",
+    "blurb": "In Marbella, Spain.",
+    "featured": false
+  },
+  {
     "id": 4411,
     "url": "https://whatahotel.com/hotels/4411/eagles-villas.html",
     "name": "Eagles Villas",
@@ -1394,6 +1454,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 3494,
+    "url": "https://whatahotel.com/hotels/3494/faena-hotel-miami-beach.html",
+    "name": "Faena Hotel Miami Beach",
+    "loc": "Miami Beach, United States",
+    "city": "Miami Beach",
+    "country": "United States",
+    "region": "North America",
+    "regionKey": "north-america",
+    "collection": "Leading Hotels of the World",
+    "brand": "Leading Hotels of the World",
+    "scene": "beach",
+    "blurb": "In Miami Beach, United States.",
+    "featured": false
+  },
+  {
     "id": 6692,
     "url": "https://whatahotel.com/hotels/6692/fairmont-heritage-place-franz-klammer-lodge.html",
     "name": "Fairmont Heritage Place Franz Klammer Lodge",
@@ -1421,21 +1496,6 @@ window.WAH_PROPERTIES = [
     "brand": "Fairmont",
     "scene": "tropical",
     "blurb": "In Mayakoba, Mexico.",
-    "featured": false
-  },
-  {
-    "id": 2520,
-    "url": "https://whatahotel.com/hotels/2520/fairmont-heritage-place-ghirardelli-sq-.html",
-    "name": "Fairmont Heritage Place, Ghirardelli Sq.",
-    "loc": "San Francisco, United States",
-    "city": "San Francisco",
-    "country": "United States",
-    "region": "North America",
-    "regionKey": "north-america",
-    "collection": "Fairmont Hotels",
-    "brand": "Fairmont",
-    "scene": "city",
-    "blurb": "In San Francisco, United States.",
     "featured": false
   },
   {
@@ -1946,8 +2006,7 @@ window.WAH_PROPERTIES = [
     "brand": "Signature Collection",
     "scene": "desert",
     "blurb": "In Taos, United States.",
-    "featured": false,
-    "requestOnly": true
+    "featured": false
   },
   {
     "id": 6280,
@@ -2235,21 +2294,6 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
-    "id": 1970,
-    "url": "https://whatahotel.com/hotels/1970/intercontinental-bora-bora-thalasso-.html",
-    "name": "InterContinental Bora Bora & Thalasso",
-    "loc": "Bora Bora, French Polynesia",
-    "city": "Bora Bora",
-    "country": "French Polynesia",
-    "region": "Pacific & Indian Ocean",
-    "regionKey": "pacific",
-    "collection": "InterContinental Hotels & Resorts",
-    "brand": "InterContinental",
-    "scene": "tropical",
-    "blurb": "In Bora Bora, French Polynesia.",
-    "featured": false
-  },
-  {
     "id": 3609,
     "url": "https://whatahotel.com/hotels/3609/intercontinental-hayman-island-resort.html",
     "name": "InterContinental Hayman Island Resort",
@@ -2265,18 +2309,18 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
-    "id": 3362,
-    "url": "https://whatahotel.com/hotels/3362/intercontinental-koh-samui.html",
-    "name": "Intercontinental Koh Samui",
-    "loc": "Koh Samui, Thailand",
-    "city": "Koh Samui",
-    "country": "Thailand",
-    "region": "Asia",
-    "regionKey": "asia",
+    "id": 3590,
+    "url": "https://whatahotel.com/hotels/3590/intercontinental-presidente-cozumel-resort-.html",
+    "name": "Intercontinental Presidente Cozumel Resort",
+    "loc": "Cozumel, Mexico",
+    "city": "Cozumel",
+    "country": "Mexico",
+    "region": "Latin America & Caribbean",
+    "regionKey": "latam-caribbean",
     "collection": "InterContinental Hotels & Resorts",
     "brand": "InterContinental",
     "scene": "tropical",
-    "blurb": "In Koh Samui, Thailand.",
+    "blurb": "In Cozumel, Mexico.",
     "featured": false
   },
   {
@@ -2865,6 +2909,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 2264,
+    "url": "https://whatahotel.com/hotels/2264/me-marbella.html",
+    "name": "ME Marbella",
+    "loc": "Marbella, Spain",
+    "city": "Marbella",
+    "country": "Spain",
+    "region": "Europe",
+    "regionKey": "europe",
+    "collection": "Leading Hotels of the World",
+    "brand": "Leading Hotels of the World",
+    "scene": "countryside",
+    "blurb": "In Marbella, Spain.",
+    "featured": false
+  },
+  {
     "id": 6732,
     "url": "https://whatahotel.com/hotels/6732/meadowstone-manor.html",
     "name": "Meadowstone Manor",
@@ -3331,6 +3390,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 5032,
+    "url": "https://whatahotel.com/hotels/5032/pendry-park-city.html",
+    "name": "Pendry Park City",
+    "loc": "Park City, United States",
+    "city": "Park City",
+    "country": "United States",
+    "region": "North America",
+    "regionKey": "north-america",
+    "collection": "The Signature Collection",
+    "brand": "Signature Collection",
+    "scene": "mountain",
+    "blurb": "In Park City, United States.",
+    "featured": false
+  },
+  {
     "id": 1572,
     "url": "https://whatahotel.com/hotels/1572/peter-island-resort-spa.html",
     "name": "Peter Island Resort & Spa",
@@ -3748,6 +3822,21 @@ window.WAH_PROPERTIES = [
     "brand": "Rosewood",
     "scene": "tropical",
     "blurb": "In Nassau, Bahamas.",
+    "featured": false
+  },
+  {
+    "id": 7192,
+    "url": "https://whatahotel.com/hotels/7192/rosewood-blue-palace-crete.html",
+    "name": "Rosewood Blue Palace Crete",
+    "loc": "Crete Island, Greece",
+    "city": "Crete Island",
+    "country": "Greece",
+    "region": "Europe",
+    "regionKey": "europe",
+    "collection": "Rosewood Hotels & Resorts",
+    "brand": "Rosewood",
+    "scene": "beach",
+    "blurb": "In Crete Island, Greece.",
     "featured": false
   },
   {
@@ -4950,6 +5039,21 @@ window.WAH_PROPERTIES = [
     "brand": "St. Regis",
     "scene": "beach",
     "blurb": "In Miami Beach, United States.",
+    "featured": false
+  },
+  {
+    "id": 7014,
+    "url": "https://whatahotel.com/hotels/7014/the-st-regis-costa-mujeres-resort-cancun.html",
+    "name": "The St. Regis Costa Mujeres Resort, Cancun",
+    "loc": "Cancun, Mexico",
+    "city": "Cancun",
+    "country": "Mexico",
+    "region": "Latin America & Caribbean",
+    "regionKey": "latam-caribbean",
+    "collection": "St. Regis Hotels & Resorts",
+    "brand": "St. Regis",
+    "scene": "tropical",
+    "blurb": "In Cancun, Mexico.",
     "featured": false
   },
   {
