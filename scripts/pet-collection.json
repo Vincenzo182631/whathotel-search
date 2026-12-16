@@ -1,8 +1,8 @@
 {
  "source": "https://www.whatahotel.com/collection/pet-friendly-luxury-hotels.html",
- "fetched": "2026-11-20",
+ "fetched": "2026-12-16",
  "intro": [
-  "Your dog or cat doesn't have to stay home. These 751 luxury hotels welcome pets, from Kimpton and Thompson to Four Seasons, The Ritz-Carlton, St. Regis, Park Hyatt and independent country houses across Europe. You'll find them in more than 60 countries, with the most in New York, San Francisco, Paris, London, Chicago, Washington DC, Rome and Milan.",
+  "Your dog or cat doesn't have to stay home. These 756 luxury hotels welcome pets, from Kimpton and Thompson to Four Seasons, The Ritz-Carlton, St. Regis, Park Hyatt and independent country houses across Europe. You'll find them in more than 60 countries, with the most in New York, San Francisco, Paris, London, Chicago, Washington DC, Rome and Milan.",
   "Book through WhataHotel! and you pay the hotel's own rate, with our preferred-partner perks added where the hotel offers them. Pet rules are set by each hotel, and they change. Before you book, a Lorraine Travel advisor will confirm the details for your pet: the fee, the weight limit, how many pets are allowed and which room types qualify."
  ],
  "hotels": [
@@ -137,15 +137,6 @@
    "slug": "omni-tempe-hotel-at-asu",
    "name": "Omni Tempe Hotel at ASU",
    "program": "The Signature Collection",
-   "country": "United States",
-   "region": "Arizona",
-   "city": "Tempe"
-  },
-  {
-   "id": 6441,
-   "slug": "the-westin-tempe",
-   "name": "The Westin Tempe",
-   "program": "Westin Hotels & Resorts under the Marriott Luminous Program",
    "country": "United States",
    "region": "Arizona",
    "city": "Tempe"
@@ -1744,6 +1735,15 @@
    "city": "Honolulu"
   },
   {
+   "id": 6374,
+   "slug": "1-hotel-hanalei-bay",
+   "name": "1 Hotel Hanalei Bay",
+   "program": "1 Hotel",
+   "country": "United States",
+   "region": "Hawaii",
+   "city": "Kauai"
+  },
+  {
    "id": 2706,
    "slug": "andaz-maui-at-wailea",
    "name": "Andaz Maui at Wailea",
@@ -2279,6 +2279,15 @@
    "slug": "the-cosmopolitan-of-las-vegas",
    "name": "The Cosmopolitan of Las Vegas",
    "program": "Autograph Collection under the Marriott Luminous Program",
+   "country": "United States",
+   "region": "Nevada",
+   "city": "Las Vegas"
+  },
+  {
+   "id": 3556,
+   "slug": "the-reserve-at-park-mgm",
+   "name": "The Reserve at Park MGM",
+   "program": "The Signature Collection",
    "country": "United States",
    "region": "Nevada",
    "city": "Las Vegas"
@@ -4534,6 +4543,15 @@
    "city": "Crete Island"
   },
   {
+   "id": 7192,
+   "slug": "rosewood-blue-palace-crete",
+   "name": "Rosewood Blue Palace Crete",
+   "program": "Rosewood Hotels & Resorts",
+   "country": "Greece",
+   "region": null,
+   "city": "Crete Island"
+  },
+  {
    "id": 6946,
    "slug": "domes-novos-santorini",
    "name": "Domes Novos Santorini",
@@ -5263,12 +5281,21 @@
    "city": "St. Julians"
   },
   {
+   "id": 7194,
+   "slug": "amanvari",
+   "name": "Amanvari",
+   "program": "Aman Hotels & Resorts",
+   "country": "Mexico",
+   "region": "California",
+   "city": "Cabo San Lucas"
+  },
+  {
    "id": 6911,
    "slug": "hacienda-del-mar-los-cabos",
    "name": "Hacienda del Mar Los Cabos",
    "program": "Autograph Collection under the Marriott Luminous Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cabo San Lucas"
   },
   {
@@ -5277,7 +5304,7 @@
    "name": "ME Cabo by Melia",
    "program": "The Signature Collection",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cabo San Lucas"
   },
   {
@@ -5286,7 +5313,7 @@
    "name": "Solaz",
    "program": "The Luxury Collection under the Marriott STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cabo San Lucas"
   },
   {
@@ -5295,7 +5322,7 @@
    "name": "The Cape",
    "program": "Thompson Hotels, under Hyatt Prive' Prorgam",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cabo San Lucas"
   },
   {
@@ -5304,7 +5331,7 @@
    "name": "The Residences at Solaz, Los Cabos",
    "program": "The Luxury Collection under the Marriott STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cabo San Lucas"
   },
   {
@@ -5313,7 +5340,7 @@
    "name": "Zadun, a Ritz-Carlton Reserve",
    "program": "Ritz Carlton Hotels & Resorts under Marriott's STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cabo San Lucas"
   },
   {
@@ -5322,7 +5349,7 @@
    "name": "InterContinental Presidente Cancun Resort",
    "program": "InterContinental Hotels & Resorts under The IHG Destined Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cancun"
   },
   {
@@ -5331,7 +5358,7 @@
    "name": "Waldorf Astoria Cancun",
    "program": "Waldorf Astoria Hotels Under the Hilton for Luxury Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cancun"
   },
   {
@@ -5340,7 +5367,7 @@
    "name": "Waldorf Astoria Riviera Maya",
    "program": "Waldorf Astoria Hotels Under the Hilton for Luxury Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cancun"
   },
   {
@@ -5349,7 +5376,7 @@
    "name": "Intercontinental Presidente Cozumel Resort",
    "program": "InterContinental Hotels & Resorts under The IHG Destined Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Cozumel"
   },
   {
@@ -5358,7 +5385,7 @@
    "name": "Secrets Impression Isla Mujeres",
    "program": "The Signature Collection",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Isla Mujeres"
   },
   {
@@ -5367,7 +5394,7 @@
    "name": "The Riviera Maya EDITION at Kanai",
    "program": "EDITION Hotels under The Marriott STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Kanai"
   },
   {
@@ -5376,7 +5403,7 @@
    "name": "The St. Regis Kanai Resort, Riviera Maya",
    "program": "St. Regis Hotels & Resorts under The Marriott STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Kanai"
   },
   {
@@ -5385,7 +5412,7 @@
    "name": "Four Seasons Hotel Mexico, D.F.",
    "program": "Four Seasons",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5394,7 +5421,7 @@
    "name": "JW Marriott Hotel Mexico City",
    "program": "JW Marriott Hotel under Marriott's Luminous Progam",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5403,7 +5430,7 @@
    "name": "Mondrian Mexico City Condesa",
    "program": "The Signature Collection",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5412,7 +5439,7 @@
    "name": "Presidente InterContinental Mexico City",
    "program": "InterContinental Hotels & Resorts under The IHG Destined Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5421,7 +5448,7 @@
    "name": "Sheraton Mexico City Maria Isabel",
    "program": "Sheraton Hotels & Resorts under The Marriott Luminous Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5430,7 +5457,7 @@
    "name": "The Ritz-Carlton Residences Mexico City",
    "program": "Ritz Carlton Hotels & Resorts under Marriott's STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5439,7 +5466,7 @@
    "name": "The St Regis Mexico City",
    "program": "St. Regis Hotels & Resorts under The Marriott STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5448,7 +5475,7 @@
    "name": "W Mexico City",
    "program": "W Hotels under the Marriott Luminous Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5457,7 +5484,7 @@
    "name": "Westin Santa Fe Mexico City",
    "program": "Westin Hotels & Resorts under the Marriott Luminous Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Mexico City"
   },
   {
@@ -5466,7 +5493,7 @@
    "name": "Alila Mayakoba",
    "program": "ALiLa",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Playa del Carmen"
   },
   {
@@ -5475,7 +5502,7 @@
    "name": "The St. Regis Punta Mita Resort",
    "program": "St. Regis Hotels & Resorts under The Marriott STARS Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Punta Mita"
   },
   {
@@ -5484,7 +5511,7 @@
    "name": "W Punta de Mita",
    "program": "W Hotels under the Marriott Luminous Program",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "Punta Mita"
   },
   {
@@ -5493,7 +5520,7 @@
    "name": "Numu Boutique Hotel San Miguel de Allende",
    "program": "Hyatt",
    "country": "Mexico",
-   "region": null,
+   "region": "California",
    "city": "San Miguel de Allende"
   },
   {
@@ -5603,6 +5630,15 @@
    "country": "Peru",
    "region": null,
    "city": "Lima"
+  },
+  {
+   "id": 7189,
+   "slug": "mandarin-oriental-makati-manila",
+   "name": "Mandarin Oriental Makati, Manila",
+   "program": "Mandarin Oriental",
+   "country": "Philippines",
+   "region": null,
+   "city": "Manila"
   },
   {
    "id": 2805,
@@ -6440,6 +6476,15 @@
    "country": "Turkey",
    "region": null,
    "city": "Izmir"
+  },
+  {
+   "id": 7196,
+   "slug": "beach-enclave-turks-caicos",
+   "name": "Beach Enclave Turks & Caicos",
+   "program": "The Signature Collection",
+   "country": "Turks and Caicos Islands",
+   "region": null,
+   "city": "Providenciales"
   },
   {
    "id": 3432,
