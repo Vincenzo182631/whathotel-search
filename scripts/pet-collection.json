@@ -1,8 +1,8 @@
 {
  "source": "https://www.whatahotel.com/collection/pet-friendly-luxury-hotels.html",
- "fetched": "2026-12-16",
+ "fetched": "2026-12-19",
  "intro": [
-  "Your dog or cat doesn't have to stay home. These 756 luxury hotels welcome pets, from Kimpton and Thompson to Four Seasons, The Ritz-Carlton, St. Regis, Park Hyatt and independent country houses across Europe. You'll find them in more than 60 countries, with the most in New York, San Francisco, Paris, London, Chicago, Washington DC, Rome and Milan.",
+  "Your dog or cat doesn't have to stay home. These 757 luxury hotels welcome pets, from Kimpton and Thompson to Four Seasons, The Ritz-Carlton, St. Regis, Park Hyatt and independent country houses across Europe. You'll find them in more than 60 countries, with the most in New York, San Francisco, Paris, London, Chicago, Washington DC, Rome and Milan.",
   "Book through WhataHotel! and you pay the hotel's own rate, with our preferred-partner perks added where the hotel offers them. Pet rules are set by each hotel, and they change. Before you book, a Lorraine Travel advisor will confirm the details for your pet: the fee, the weight limit, how many pets are allowed and which room types qualify."
  ],
  "hotels": [
@@ -5825,6 +5825,15 @@
    "slug": "jw-marriott-bucharest",
    "name": "JW Marriott Bucharest",
    "program": "JW Marriott Hotel under Marriott's Luminous Progam",
+   "country": "Romania",
+   "region": null,
+   "city": "Bucharest"
+  },
+  {
+   "id": 7199,
+   "slug": "the-marmorosch-bucharest-autograph-collection",
+   "name": "The Marmorosch Bucharest, Autograph Collection",
+   "program": "Autograph Collection under the Marriott Luminous Program",
    "country": "Romania",
    "region": null,
    "city": "Bucharest"
