@@ -179,6 +179,11 @@ window.WAH_PETS = {
   "text": "Solaz welcomes pets with a maximum of 2 pets allowed per stay, each weighing up to 40 kilograms. A non-refundable cleaning fee of $120 USD per stay applies for guests traveling with their furry companions.",
   "src": "whatahotel"
  },
+ "3590": {
+  "ok": 1,
+  "text": "Listed in WhataHotel's Pet-Friendly Luxury Hotels collection. Pet rules are set by the hotel and can change; an advisor confirms the fee, weight limit, number of pets and room types before you book.",
+  "src": "collection"
+ },
  "3617": {
   "ok": 1,
   "text": "Pet-friendly (up to two dogs totaling 70 lbs or less, charges apply). Non-smoking property ($500 cleaning fee if violated).",
@@ -323,6 +328,16 @@ window.WAH_PETS = {
   "ok": 1,
   "text": "Up to one (1) pet, cat or dog only, per suite. Pet must not weigh more than 50 pounds. A one-time, non-refundable Pet Cleaning Fee of $150.00 plus tax will be charged to your suite. Pet and pet owners are encouraged to stay in our “pet friendly” assigned suites. (Please inform the Reservations Department of your intention to bring a pet at the time of booking). Pets are not allowed in pool, restaurant or fitness center areas.",
   "src": "official"
+ },
+ "7192": {
+  "ok": 1,
+  "text": "Listed in WhataHotel's Pet-Friendly Luxury Hotels collection. Pet rules are set by the hotel and can change; an advisor confirms the fee, weight limit, number of pets and room types before you book.",
+  "src": "collection"
+ },
+ "7196": {
+  "ok": 1,
+  "text": "Listed in WhataHotel's Pet-Friendly Luxury Hotels collection. Pet rules are set by the hotel and can change; an advisor confirms the fee, weight limit, number of pets and room types before you book.",
+  "src": "collection"
  },
  "mo-cirencester-estate": {
   "ok": 1,

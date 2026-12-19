@@ -1,8 +1,8 @@
 # WhataHotel! Homes — full collection
 
-> Every property on https://pro.whatahotel.com/homes (379 total): 337 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-11-24 from the page data.
+> Every property on https://pro.whatahotel.com/homes (386 total): 344 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-16 from the page data.
 
-## North America (96)
+## North America (98)
 
 ### Canada
 
@@ -21,12 +21,13 @@
 - [Blackberry Farm](https://whatahotel.com/hotels/4839/blackberry-farm.html): Walland, United States — Relais & Châteaux
 - [Caribe Royale Orlando](https://whatahotel.com/hotels/7174/caribe-royale-orlando.html): Orlando and Disney World, United States — Signature Collection
 - [Carneros Resort & Spa](https://whatahotel.com/hotels/1636/carneros-resort-spa.html): Napa Valley, United States — Preferred
+- [Cavallo Point - the Lodge at the Golden Gate](https://whatahotel.com/hotels/2256/cavallo-point-the-lodge-at-the-golden-gate.html): Sausalito, United States — Preferred
 - [Chatham Bars Inn](https://whatahotel.com/hotels/1783/chatham-bars-inn.html): Cape Cod, United States — Leading Hotels of the World
 - [Conrad Fort Lauderdale Beach](https://whatahotel.com/hotels/3333/conrad-fort-lauderdale-beach.html): Fort Lauderdale, United States — Hilton
 - [EAST Miami](https://whatahotel.com/hotels/3149/east-miami.html): Brickell, Miami, United States — Preferred
 - [Edgewood Tahoe Resort](https://whatahotel.com/hotels/3530/edgewood-tahoe-resort.html): Lake Tahoe, United States — Signature Collection
+- [Faena Hotel Miami Beach](https://whatahotel.com/hotels/3494/faena-hotel-miami-beach.html): Miami Beach, United States — Leading Hotels of the World
 - [Fairmont Heritage Place Franz Klammer Lodge](https://whatahotel.com/hotels/6692/fairmont-heritage-place-franz-klammer-lodge.html): Telluride, United States — Fairmont
-- [Fairmont Heritage Place, Ghirardelli Sq.](https://whatahotel.com/hotels/2520/fairmont-heritage-place-ghirardelli-sq-.html): San Francisco, United States — Fairmont
 - [Fairmont Kea Lani, Maui](https://whatahotel.com/hotels/1223/fairmont-kea-lani-maui.html): Maui, United States — Fairmont
 - [Fairmont Miramar Hotel & Bungalows](https://whatahotel.com/hotels/2133/fairmont-miramar-hotel-bungalows-.html): Los Angeles, United States — Fairmont
 - [Four Seasons Aviara Residence Club](https://whatahotel.com/hotels/2543/four-seasons-aviara-residence-club.html): San Diego, Aviara, United States — Four Seasons
@@ -58,6 +59,7 @@
 - [Mountain Shadows](https://whatahotel.com/hotels/3685/mountain-shadows.html): Paradise Valley, United States — Preferred
 - [Nemacolin Woodlands Resort](https://whatahotel.com/hotels/4510/nemacolin-woodlands-resort.html): Farmington, United States — Signature Collection
 - [Omni Orlando at Champions Gate](https://whatahotel.com/hotels/7078/omni-orlando-at-champions-gate.html): Orlando and Disney World, United States — Omni
+- [Pendry Park City](https://whatahotel.com/hotels/5032/pendry-park-city.html): Park City, United States — Signature Collection
 - [PGA National Resort](https://whatahotel.com/hotels/6211/pga-national-resort-.html): Palm Beach, United States — Signature Collection
 - [Playa Largo Resort & Spa](https://whatahotel.com/hotels/3808/playa-largo-resort-spa.html): Key Largo, United States — Autograph Collection
 - [Rancho Valencia](https://whatahotel.com/hotels/1449/rancho-valencia.html): Rancho Santa Fe, United States — Signature Collection
@@ -106,7 +108,7 @@
 - [Wild Dunes Resort - Residences At Sweetgrass](https://whatahotel.com/hotels/6557/wild-dunes-resort-residences-at-sweetgrass-.html): Charleston, United States — Hyatt
 - [Wild Dunes Resort Homes & Villas](https://whatahotel.com/hotels/6558/wild-dunes-resort-homes-villas.html): Charleston, United States — Hyatt
 
-## Latin America & Caribbean (89)
+## Latin America & Caribbean (92)
 
 ### Anguilla
 
@@ -201,6 +203,7 @@
 - [Four Seasons Resort Punta Mita](https://whatahotel.com/hotels/1414/four-seasons-resort-punta-mita.html): Punta Mita, Mexico — Four Seasons
 - [Four Seasons Resort Tamarindo](https://whatahotel.com/hotels/4746/four-seasons-resort-tamarindo.html): Tamarindo, Mexico — Four Seasons
 - [Hotel Esencia](https://whatahotel.com/hotels/1815/hotel-esencia-.html): Cancun, Mexico — Signature Collection
+- [Intercontinental Presidente Cozumel Resort](https://whatahotel.com/hotels/3590/intercontinental-presidente-cozumel-resort-.html): Cozumel, Mexico — InterContinental
 - [Las Ventanas Al Paraiso](https://whatahotel.com/hotels/985/las-ventanas-al-paraiso.html): Cabo San Lucas, Mexico — Rosewood
 - [Maroma, A Belmond Hotel](https://whatahotel.com/hotels/1066/maroma-a-belmond-hotel.html): Cancun, Mexico — Belmond
 - [Montage Los Cabos, Mexico](https://whatahotel.com/hotels/3337/montage-los-cabos-mexico.html): Cabo San Lucas, Mexico — Montage
@@ -219,6 +222,7 @@
 - [The Residences at Solaz, Los Cabos](https://whatahotel.com/hotels/7171/the-residences-at-solaz-los-cabos.html): Cabo San Lucas, Mexico — Luxury Collection
 - [The Ritz-Carlton Residences Mexico City](https://whatahotel.com/hotels/6706/the-ritz-carlton-residences-mexico-city.html): Mexico City — Ritz-Carlton
 - [The Riviera Maya EDITION at Kanai](https://whatahotel.com/hotels/6547/the-riviera-maya-edition-at-kanai.html): Kanai, Mexico — EDITION
+- [The St. Regis Costa Mujeres Resort, Cancun](https://whatahotel.com/hotels/7014/the-st-regis-costa-mujeres-resort-cancun.html): Cancun, Mexico — St. Regis
 - [The St. Regis Kanai Resort, Riviera Maya](https://whatahotel.com/hotels/6290/the-st-regis-kanai-resort-riviera-maya.html): Kanai, Mexico — St. Regis
 - [The St. Regis Punta Mita Resort](https://whatahotel.com/hotels/2212/the-st-regis-punta-mita-resort.html): Punta Mita, Mexico — St. Regis
 - [Waldorf Astoria Los Cabos Pedregal](https://whatahotel.com/hotels/2262/waldorf-astoria-los-cabos-pedregal.html): Cabo San Lucas, Mexico — Waldorf Astoria
@@ -257,6 +261,7 @@
 ### Turks & Caicos
 
 - [Amanyara](https://whatahotel.com/hotels/1523/amanyara.html): Turks & Caicos — Aman
+- [Beach Enclave Turks & Caicos](https://whatahotel.com/hotels/7196/beach-enclave-turks-caicos.html): Providenciales, Turks & Caicos — Signature Collection
 - [COMO Parrot Cay, Turks & Caicos](https://whatahotel.com/hotels/1057/como-parrot-cay-turks-caicos.html): Turks & Caicos — COMO
 - [Grace Bay Club](https://whatahotel.com/hotels/956/grace-bay-club.html): Turks & Caicos — Leading Hotels of the World
 - [Grace Bay Club Villa Seaclusion](https://whatahotel.com/hotels/3944/grace-bay-club-villa-seaclusion.html): Turks & Caicos — Leading Hotels of the World
@@ -266,7 +271,7 @@
 - [Villa Mani](https://whatahotel.com/hotels/4180/villa-mani.html): Turks & Caicos — Signature Collection
 - [Wymara Resort, Turks and Caicos](https://whatahotel.com/hotels/3901/wymara-resort-turks-and-caicos.html): Turks & Caicos — Signature Collection
 
-## Europe (96)
+## Europe (99)
 
 ### Austria
 
@@ -308,6 +313,7 @@
 - [One&Only Kea Island](https://whatahotel.com/hotels/6539/one-only-kea-island.html): Athens, Greece — One&Only
 - [Phaea Blue Palace](https://whatahotel.com/hotels/1408/phaea-blue-palace.html): Elounda, Greece — Signature Collection
 - [Porto Zante Villas & Spa](https://whatahotel.com/hotels/6075/porto-zante-villas-spa.html): Zakinthos, Greece — Small Luxury Hotels
+- [Rosewood Blue Palace Crete](https://whatahotel.com/hotels/7192/rosewood-blue-palace-crete.html): Crete Island, Greece — Rosewood
 - [Santa Marina](https://whatahotel.com/hotels/1407/santa-marina.html): Mykonos, Greece — Luxury Collection
 - SERENAOS: Ellomeno, Lefkada, Greece — Mandarin Oriental — Mandarin Oriental Exceptional Home, 5 bedrooms; request availability at https://pro.whatahotel.com/homes#exceptional-homes
 - [The Romanos](https://whatahotel.com/hotels/2786/the-romanos.html): Costa Navarino, Greece — Luxury Collection
@@ -371,9 +377,11 @@
 - Ca’n Miquelet: Deià, Mallorca, Spain — Mandarin Oriental — Mandarin Oriental Exceptional Home, 4 bedrooms; request availability at https://pro.whatahotel.com/homes#exceptional-homes
 - Can Catalina: Cala Llamp, Mallorca, Spain — Mandarin Oriental — Mandarin Oriental Exceptional Home, 5+1 bedrooms; request availability at https://pro.whatahotel.com/homes#exceptional-homes
 - [Cap Vermell Grand Hotel](https://whatahotel.com/hotels/6824/cap-vermell-grand-hotel.html): Mallorca, Spain — Leading Hotels of the World
+- [Don Carlos Marbella](https://whatahotel.com/hotels/7165/don-carlos-marbella.html): Marbella, Spain — Signature Collection
 - [Finca Cortesin Hotel Golf & Spa](https://whatahotel.com/hotels/2427/finca-cortesin-hotel-golf-spa.html): Casares, Spain — Signature Collection
 - [Hotel Arts Barcelona](https://whatahotel.com/hotels/952/hotel-arts-barcelona.html): Barcelona, Spain — Ritz-Carlton
 - [Jumeirah Mallorca](https://whatahotel.com/hotels/2753/jumeirah-mallorca.html): Mallorca, Spain — Jumeirah
+- [ME Marbella](https://whatahotel.com/hotels/2264/me-marbella.html): Marbella, Spain — Leading Hotels of the World
 - [Rosewood Villa Magna](https://whatahotel.com/hotels/2920/rosewood-villa-magna.html): Madrid, Spain — Rosewood
 - Villa Azur: Nueva Andalucía, Marbella, Spain — Mandarin Oriental — Mandarin Oriental Exceptional Home, 7 bedrooms; request availability at https://pro.whatahotel.com/homes#exceptional-homes
 - Villa Bellini: Sierra Blanca, Marbella, Spain — Mandarin Oriental — Mandarin Oriental Exceptional Home, 6 bedrooms; request availability at https://pro.whatahotel.com/homes#exceptional-homes
@@ -406,7 +414,7 @@
 - [Grosvenor House Suites](https://whatahotel.com/hotels/7169/grosvenor-house-suites.html): London, United Kingdom — Preferred
 - [Mandarin Oriental Mayfair, London](https://whatahotel.com/hotels/7046/mandarin-oriental-mayfair-london.html): London, United Kingdom — Mandarin Oriental
 
-## Asia (57)
+## Asia (56)
 
 ### Cambodia
 
@@ -475,7 +483,6 @@
 - [Dinso Resort & Villas](https://whatahotel.com/hotels/6755/dinso-resort-villas.html): Phuket, Thailand — Vignette Collection
 - [Four Seasons Resort Chiang Mai](https://whatahotel.com/hotels/1389/four-seasons-resort-chiang-mai.html): Chiang Mai, Thailand — Four Seasons
 - [Four Seasons Resort Koh Samui](https://whatahotel.com/hotels/1911/four-seasons-resort-koh-samui.html): Koh Samui, Thailand — Four Seasons
-- [Intercontinental Koh Samui](https://whatahotel.com/hotels/3362/intercontinental-koh-samui.html): Koh Samui, Thailand — InterContinental
 - [JW Marriott Khao Lak Resort & Spa](https://whatahotel.com/hotels/3723/jw-marriott-khao-lak-resort-spa.html): Khao Lak, Thailand — JW Marriott
 - [JW Marriott Phuket Resort & Spa](https://whatahotel.com/hotels/3725/jw-marriott-phuket-resort-spa.html): Phuket, Thailand — JW Marriott
 - [Mandarin Oriental, Bangkok](https://whatahotel.com/hotels/1045/mandarin-oriental-bangkok-.html): Bangkok, Thailand — Mandarin Oriental
@@ -550,7 +557,7 @@
 - [The Abu Dhabi EDITION](https://whatahotel.com/hotels/3468/the-abu-dhabi-edition.html): Abu Dhabi, United Arab Emirates — EDITION
 - [The Biltmore Hotel Villas](https://whatahotel.com/hotels/7006/the-biltmore-hotel-villas.html): Dubai, United Arab Emirates — Leading Hotels of the World
 
-## Pacific & Indian Ocean (15)
+## Pacific & Indian Ocean (14)
 
 ### Australia
 
@@ -565,7 +572,6 @@
 ### French Polynesia
 
 - [Four Seasons Resort Bora Bora](https://whatahotel.com/hotels/2280/four-seasons-resort-bora-bora.html): Bora Bora, French Polynesia — Four Seasons
-- [InterContinental Bora Bora & Thalasso](https://whatahotel.com/hotels/1970/intercontinental-bora-bora-thalasso-.html): Bora Bora, French Polynesia — InterContinental
 - [Le Taha'a Island Resort & Spa](https://whatahotel.com/hotels/1346/le-taha-a-island-resort-spa.html): Taha'a, French Polynesia — Relais & Châteaux
 - [The Brando](https://whatahotel.com/hotels/2987/the-brando.html): Papeete, French Polynesia — Signature Collection
 
