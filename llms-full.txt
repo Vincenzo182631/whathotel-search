@@ -1,6 +1,6 @@
 # WhataHotel! Homes — full collection
 
-> Every property on https://pro.whatahotel.com/homes (386 total): 344 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-16 from the page data.
+> Every property on https://pro.whatahotel.com/homes (385 total): 343 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-24 from the page data.
 
 ## North America (98)
 
@@ -414,7 +414,7 @@
 - [Grosvenor House Suites](https://whatahotel.com/hotels/7169/grosvenor-house-suites.html): London, United Kingdom — Preferred
 - [Mandarin Oriental Mayfair, London](https://whatahotel.com/hotels/7046/mandarin-oriental-mayfair-london.html): London, United Kingdom — Mandarin Oriental
 
-## Asia (56)
+## Asia (55)
 
 ### Cambodia
 
@@ -479,7 +479,6 @@
 - [Andaz Pattaya Jomtien Beach](https://whatahotel.com/hotels/6393/andaz-pattaya-jomtien-beach.html): Pattaya, Thailand — Hyatt
 - [Banyan Tree Phuket](https://whatahotel.com/hotels/6479/banyan-tree-phuket.html): Phuket, Thailand — Banyan Tree
 - [Banyan Tree Samui](https://whatahotel.com/hotels/7073/banyan-tree-samui.html): Koh Samui, Thailand — Banyan Tree
-- [Belmond Napasai](https://whatahotel.com/hotels/2513/belmond-napasai-.html): Koh Samui, Thailand — Belmond
 - [Dinso Resort & Villas](https://whatahotel.com/hotels/6755/dinso-resort-villas.html): Phuket, Thailand — Vignette Collection
 - [Four Seasons Resort Chiang Mai](https://whatahotel.com/hotels/1389/four-seasons-resort-chiang-mai.html): Chiang Mai, Thailand — Four Seasons
 - [Four Seasons Resort Koh Samui](https://whatahotel.com/hotels/1911/four-seasons-resort-koh-samui.html): Koh Samui, Thailand — Four Seasons

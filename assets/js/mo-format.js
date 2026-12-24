@@ -65,7 +65,8 @@
   function imageUrl(url, width) {
     if (!url) return null;
     if (/^data:/.test(url)) return url;
-    return "https://wsrv.nl/?url=" + encodeURIComponent(url.replace(/^https?:\/\//, "")) + "&w=" + width + "&output=webp&q=72&we=1";
+    var ssl = /^https:\/\/[^/]*(filesafe\.space|leadconnectorhq\.com)\//.test(url) ? "ssl:" : ""; // GHL file CDN is https-only
+    return "https://wsrv.nl/?url=" + encodeURIComponent(ssl + url.replace(/^https?:\/\//, "")) + "&w=" + width + "&output=webp&q=72&we=1";
   }
 
   /* ------------------------------------------------------------------

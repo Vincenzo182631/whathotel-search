@@ -661,7 +661,8 @@
     if (!IMG_OPT || !url) return url;
     if (/^data:/.test(url) || url.indexOf("wsrv.nl") !== -1) return url; // already inline/optimized
     var w = Math.min(width || IMG_MAX_W, IMG_MAX_W);
-    var clean = url.replace(/^https?:\/\//, "");
+    // GoHighLevel's file CDN answers only over https: "ssl:" tells the proxy to use it.
+    var clean = (/^https:\/\/[^/]*(filesafe\.space|leadconnectorhq\.com)\//.test(url) ? "ssl:" : "") + url.replace(/^https?:\/\//, "");
     return IMG_PROXY + encodeURIComponent(clean) + "&w=" + w + "&output=webp&q=" + IMG_Q_EFF + "&we=1";
   }
   // Optimized URL for a property at a given render width.
@@ -1805,9 +1806,11 @@
   var PHONE_MQ = window.matchMedia ? window.matchMedia("(max-width: 899px)") : null;
   function isPhone() { return !!(PHONE_MQ && PHONE_MQ.matches); }
   /* Scroll a section to the top and make sure it gets there. Content above it can
-     still be loading (photos, the Exceptional Homes list), which pushes the target
-     down mid-scroll and leaves a long smooth scroll stranded partway; so check a
-     few times and finish the jump. Stops as soon as the visitor scrolls or taps. */
+     still be loading (photos, the Exceptional Homes list, which roughly doubles the
+     page height when it arrives), which pushes the target down mid-scroll and leaves
+     a long smooth scroll stranded partway; so keep checking for a few seconds and
+     finish the jump. Stops as soon as the visitor scrolls or taps. Used by every
+     in-page menu link (data-scroll), not only the footer. */
   var scrollFix = { t: 0, user: false };
   ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) {
     window.addEventListener(ev, function () { scrollFix.user = true; }, { passive: true });
@@ -1820,7 +1823,7 @@
     (function check() {
       scrollFix.t = setTimeout(function () {
         if (scrollFix.user) return;
-        if (Math.abs(el.getBoundingClientRect().top - margin) > 48 && tries++ < 6) { el.scrollIntoView({ behavior: "auto", block: "start" }); check(); }
+        if (Math.abs(el.getBoundingClientRect().top - margin) > 48 && tries++ < 12) { el.scrollIntoView({ behavior: "auto", block: "start" }); check(); }
       }, tries ? 400 : (smooth ? 1100 : 400));
     })();
   }

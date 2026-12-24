@@ -318,9 +318,6 @@ window.WAH_IMAGES = {
   "2493": {
     "hero": "https://whatahotel.com/content/hotels/2493/Saxon-TerraceView1-Adjusted.jpg"
   },
-  "2513": {
-    "hero": "https://whatahotel.com/content/hotels/2513/napasai.jpg"
-  },
   "2539": {
     "hero": "https://www.whatahotel.com/content/hotels/2539/miaxr-suite-1885-hor-clsc.jpg"
   },

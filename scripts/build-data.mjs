@@ -31,6 +31,7 @@ const REMOVED = new Set([
   2520, // Fairmont Heritage Place, Ghirardelli Square, San Francisco
   1970, // InterContinental Bora Bora & Thalasso
   3362, // InterContinental Koh Samui
+  2513, // Belmond Napasai, Koh Samui (WhataHotel! page removed, Dec 2026)
 ]);
 const source = JSON.parse(readFileSync(join(__dirname, "source-homes.json"), "utf8"))
   .filter((s) => !REMOVED.has(Number(s.id)));
