@@ -41,7 +41,7 @@ window.WAH_REGIONS = [
     "label": "Asia",
     "blurb": "Private pool villas & residences across Southeast Asia and beyond.",
     "scene": "tropical",
-    "count": 53
+    "count": 52
   },
   {
     "key": "mea",
@@ -104,10 +104,6 @@ window.WAH_BRANDS = [
     "count": 10
   },
   {
-    "label": "Belmond",
-    "count": 8
-  },
-  {
     "label": "Jumeirah",
     "count": 8
   },
@@ -117,6 +113,10 @@ window.WAH_BRANDS = [
   },
   {
     "label": "Aman",
+    "count": 7
+  },
+  {
+    "label": "Belmond",
     "count": 7
   },
   {
@@ -911,21 +911,6 @@ window.WAH_PROPERTIES = [
     "brand": "Belmond",
     "scene": "tropical",
     "blurb": "In Cusco, Peru.",
-    "featured": false
-  },
-  {
-    "id": 2513,
-    "url": "https://whatahotel.com/hotels/2513/belmond-napasai-.html",
-    "name": "Belmond Napasai",
-    "loc": "Koh Samui, Thailand",
-    "city": "Koh Samui",
-    "country": "Thailand",
-    "region": "Asia",
-    "regionKey": "asia",
-    "collection": "Belmond Bellini Club",
-    "brand": "Belmond",
-    "scene": "tropical",
-    "blurb": "In Koh Samui, Thailand.",
     "featured": false
   },
   {

@@ -42,6 +42,9 @@ const LS = {
 };
 
 const COLL = JSON.parse(read("scripts/pet-collection.json"));
+// Hotels removed or set inactive on WhataHotel! never appear (scripts/removed-hotels.json).
+const REMOVED = new Set(Object.keys(JSON.parse(read("scripts/removed-hotels.json")).ids).map(Number));
+COLL.hotels = COLL.hotels.filter((h) => !REMOVED.has(Number(h.id)));
 // Same GoHighLevel Inbound Webhook as the Homes "Request Availability" form (and Greg's
 // advisor requests): the GHL workflow emails Reservations@WhataHotel.com.
 const HOOK = process.env.GHL_WEBHOOK_URL || ((read("index.html").match(/<meta name="wah-ghl-webhook" content="([^"]*)"/) || [])[1] || "");

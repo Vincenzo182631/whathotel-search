@@ -1,0 +1,13 @@
+{
+  "_note": "Hotels removed or set inactive on WhataHotel!. They never appear on any pro.whatahotel.com page, even if a source list still has them (client rule, 2026-12-24).",
+  "ids": {
+    "2520": "Fairmont Heritage Place, Ghirardelli Square",
+    "1970": "InterContinental Bora Bora & Thalasso",
+    "3362": "InterContinental Koh Samui",
+    "6330": "Conrad Abu Dhabi Etihad Towers",
+    "6441": "removed earlier (client)",
+    "1553": "Four Seasons Hotel Shanghai at Puxi",
+    "2513": "Belmond Napasai",
+    "2791": "The Chatwal, New York"
+  }
+}

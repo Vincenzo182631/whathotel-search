@@ -27,11 +27,7 @@ const OUT = join(root, "assets", "js", "data.js");
 /* Properties WhataHotel! has removed because they are no longer part of any
    program. They stay off this page even if the source list still has them.
    1 Hotel South Beach (6412) was removed on 2026-12-03 and is live again (client, 2026-12-15). */
-const REMOVED = new Set([
-  2520, // Fairmont Heritage Place, Ghirardelli Square, San Francisco
-  1970, // InterContinental Bora Bora & Thalasso
-  3362, // InterContinental Koh Samui
-]);
+const REMOVED = new Set(Object.keys(JSON.parse(readFileSync(join(__dirname, "removed-hotels.json"), "utf8")).ids).map(Number));
 const source = JSON.parse(readFileSync(join(__dirname, "source-homes.json"), "utf8"))
   .filter((s) => !REMOVED.has(Number(s.id)));
 
