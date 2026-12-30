@@ -1,8 +1,8 @@
 {
  "source": "https://www.whatahotel.com/collection/pet-friendly-luxury-hotels.html",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-28",
  "intro": [
-  "Your dog or cat doesn't have to stay home. These 757 luxury hotels welcome pets, from Kimpton and Thompson to Four Seasons, The Ritz-Carlton, St. Regis, Park Hyatt and independent country houses across Europe. You'll find them in more than 60 countries, with the most in New York, San Francisco, Paris, London, Chicago, Washington DC, Rome and Milan.",
+  "Your dog or cat doesn't have to stay home. These 761 luxury hotels welcome pets, from Kimpton and Thompson to Four Seasons, The Ritz-Carlton, St. Regis, Park Hyatt and independent country houses across Europe. You'll find them in more than 60 countries, with the most in New York, San Francisco, Paris, London, Chicago, Washington DC, Rome and Milan.",
   "Book through WhataHotel! and you pay the hotel's own rate, with our preferred-partner perks added where the hotel offers them. Pet rules are set by each hotel, and they change. Before you book, a Lorraine Travel advisor will confirm the details for your pet: the fee, the weight limit, how many pets are allowed and which room types qualify."
  ],
  "hotels": [
@@ -1475,8 +1475,8 @@
   },
   {
    "id": 3264,
-   "slug": "casa-monica-resort-spa-autograph-collection",
-   "name": "Casa Monica Resort & Spa, Autograph Collection",
+   "slug": "grand-bohemian-casa-monica-st-augustine-autograph-collection",
+   "name": "Grand Bohemian Casa Monica, St. Augustine, Autograph Collection",
    "program": "Autograph Collection under the Marriott Luminous Program",
    "country": "United States",
    "region": "Florida",
@@ -2564,12 +2564,21 @@
   },
   {
    "id": 3775,
-   "slug": "grand-bohemian-hotel-asheville",
-   "name": "Grand Bohemian Hotel Asheville",
+   "slug": "grand-bohemian-lodge-asheville-autograph-collection",
+   "name": "Grand Bohemian Lodge Asheville, Autograph Collection",
    "program": "Autograph Collection under the Marriott Luminous Program",
    "country": "United States",
    "region": "North Carolina",
    "city": "Asheville"
+  },
+  {
+   "id": 4099,
+   "slug": "grand-bohemian-charlotte-autograph-collection",
+   "name": "Grand Bohemian Charlotte, Autograph Collection",
+   "program": "Autograph Collection under the Marriott Luminous Program",
+   "country": "United States",
+   "region": "North Carolina",
+   "city": "Charlotte"
   },
   {
    "id": 2446,
@@ -2657,6 +2666,15 @@
    "slug": "kimpton-riverplace-hotel-",
    "name": "Kimpton Riverplace Hotel",
    "program": "Kimpton Hotels under IHG's Destined Program",
+   "country": "United States",
+   "region": "Oregon",
+   "city": "Portland"
+  },
+  {
+   "id": 2139,
+   "slug": "the-heathman-hotel",
+   "name": "The Heathman Hotel",
+   "program": "The Signature Collection",
    "country": "United States",
    "region": "Oregon",
    "city": "Portland"
@@ -3914,9 +3932,9 @@
   },
   {
    "id": 2279,
-   "slug": "augustine-a-luxury-collection-hotel-prague",
-   "name": "Augustine, a Luxury Collection Hotel, Prague",
-   "program": "The Luxury Collection under the Marriott STARS Program",
+   "slug": "kempinski-the-augustine-prague",
+   "name": "Kempinski The Augustine, Prague",
+   "program": "Kempinski Hotels under The Kempinski Club 1897 Program",
    "country": "Czech Republic",
    "region": null,
    "city": "Prague"
@@ -4768,6 +4786,15 @@
    "city": "Amalfi Coast"
   },
   {
+   "id": 7214,
+   "slug": "il-falconiere-relais-spa",
+   "name": "Il Falconiere Relais & Spa",
+   "program": "The Signature Collection",
+   "country": "Italy",
+   "region": null,
+   "city": "Cortona"
+  },
+  {
    "id": 4229,
    "slug": "hotel-la-perla",
    "name": "Hotel La Perla",
@@ -4817,6 +4844,15 @@
    "slug": "hotel-lupaia",
    "name": "Hotel Lupaia",
    "program": "Small Luxury Hotels of The World",
+   "country": "Italy",
+   "region": null,
+   "city": "Florence"
+  },
+  {
+   "id": 1052,
+   "slug": "the-excelsior-a-luxury-collection-hotel-florence",
+   "name": "The Excelsior, a Luxury Collection Hotel, Florence",
+   "program": "The Luxury Collection under the Marriott STARS Program",
    "country": "Italy",
    "region": null,
    "city": "Florence"
@@ -6305,6 +6341,15 @@
    "country": "Switzerland",
    "region": null,
    "city": "Zurich"
+  },
+  {
+   "id": 7213,
+   "slug": "fairmont-bangkok-sukhumvit",
+   "name": "Fairmont Bangkok Sukhumvit",
+   "program": "Fairmont Hotels under Accor's HERA Program",
+   "country": "Thailand",
+   "region": null,
+   "city": "Bangkok"
   },
   {
    "id": 4666,

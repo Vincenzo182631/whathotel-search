@@ -42,6 +42,16 @@ const LS = {
 };
 
 const COLL = JSON.parse(read("scripts/pet-collection.json"));
+// Hotels removed or set inactive on WhataHotel! never appear (scripts/removed-hotels.json).
+const REMOVED = new Set(Object.keys(JSON.parse(read("scripts/removed-hotels.json")).ids).map(Number));
+COLL.hotels = COLL.hotels.filter((h) => !REMOVED.has(Number(h.id)));
+// Pet-friendly hotels added at the client's request that WhataHotel!'s collection page doesn't list yet (scripts/pet-extra.json).
+const EXTRA = existsSync(join(root, "scripts/pet-extra.json")) ? JSON.parse(read("scripts/pet-extra.json")).hotels : [];
+const EXTRA_PHOTO = {};
+for (const x of EXTRA) {
+  if (REMOVED.has(Number(x.id)) || COLL.hotels.some((h) => Number(h.id) === Number(x.id))) continue;
+  const { photo, ...h } = x; EXTRA_PHOTO[x.id] = photo || ""; COLL.hotels.push(h);
+}
 // Same GoHighLevel Inbound Webhook as the Homes "Request Availability" form (and Greg's
 // advisor requests): the GHL workflow emails Reservations@WhataHotel.com.
 const HOOK = process.env.GHL_WEBHOOK_URL || ((read("index.html").match(/<meta name="wah-ghl-webhook" content="([^"]*)"/) || [])[1] || "");
@@ -105,7 +115,7 @@ const img = (url, w, h) => url ? "https://wsrv.nl/?url=" + encodeURIComponent(ur
 
 // <img> for a lifestyle photo: a light resized copy for phones, the original for large screens.
 const lsImg = (url, alt, sizes, extra = "") => `<img src="${esc(url)}" srcset="${esc(img(url, 760))} 760w, ${esc(url)} 1600w" sizes="${sizes}" alt="${esc(alt)}" decoding="async" ${extra}>`;
-const hotels = COLL.hotels.map((h) => Object.assign({}, h, { brand: brandOf(h.program), photo: IMAGES[h.id] || "" }));
+const hotels = COLL.hotels.map((h) => Object.assign({}, h, { brand: brandOf(h.program), photo: IMAGES[h.id] || EXTRA_PHOTO[h.id] || "" }));
 const countries = [];
 hotels.forEach((h) => { if (!countries.includes(h.country)) countries.push(h.country); });
 const byCountry = Object.fromEntries(countries.map((c) => [c, hotels.filter((h) => h.country === c)]));
