@@ -1,8 +1,9 @@
 {
- "_note": "Pet-friendly hotels not (yet) on WhataHotel!'s Pet-Friendly collection page, added at the client's request (2026-12-30). Their WhataHotel! pages list 'Pets allowed'. Drop an entry once WhataHotel! lists it (the build skips duplicates).",
+ "_note": "Pet-friendly hotels not (yet) on WhataHotel!'s Pet-Friendly collection page, added at the client's request (2026-12-30). Their WhataHotel! pages list 'Pets allowed'. The Standard, Brussels added 2026-12-30 (Greg: check the new hotels). Drop an entry once WhataHotel! lists it (the build skips duplicates).",
  "hotels": [
   {"id": 7200, "slug": "grand-hyatt-cancun-beach-resort", "name": "Grand Hyatt Cancun Beach Resort", "program": "Grand Hyatt under The Hyatt Prive' Prorgam", "country": "Mexico", "region": "Quintana Roo", "city": "Cancun", "photo": "https://www.whatahotel.com/content/hotels/7200/Grand_Hyatt_Cancun_Beach_Resort.jpg"},
   {"id": 7201, "slug": "grand-hyatt-los-cabos-resort-golf-spa", "name": "Grand Hyatt Los Cabos Resort, Golf & Spa", "program": "Grand Hyatt under The Hyatt Prive' Prorgam", "country": "Mexico", "region": "Baja California Sur", "city": "Cabo San Lucas", "photo": "https://www.whatahotel.com/content/hotels/7201/Grand_Hyatt_Los_Cabos.jpg"},
-  {"id": 7197, "slug": "hotel-eleo-at-the-university-of-florida", "name": "Hotel ELEO at the University of Florida", "program": "The Signature Collection", "country": "United States", "region": "Florida", "city": "Gainesville", "photo": "https://www.whatahotel.com/content/hotels/7197/eleo_gainesville.jpg"}
+  {"id": 7197, "slug": "hotel-eleo-at-the-university-of-florida", "name": "Hotel ELEO at the University of Florida", "program": "The Signature Collection", "country": "United States", "region": "Florida", "city": "Gainesville", "photo": "https://www.whatahotel.com/content/hotels/7197/eleo_gainesville.jpg"},
+  {"id": 7203, "slug": "the-standard-brussels", "name": "The Standard, Brussels", "program": "The Standard", "country": "Belgium", "region": null, "city": "Brussels", "photo": "https://www.whatahotel.com/content/hotels/7203/The_Standard_Brussels.jpg"}
  ]
 }
