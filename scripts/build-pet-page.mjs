@@ -45,6 +45,12 @@ const COLL = JSON.parse(read("scripts/pet-collection.json"));
 // Hotels removed or set inactive on WhataHotel! never appear (scripts/removed-hotels.json).
 const REMOVED = new Set(Object.keys(JSON.parse(read("scripts/removed-hotels.json")).ids).map(Number));
 COLL.hotels = COLL.hotels.filter((h) => !REMOVED.has(Number(h.id)));
+// WhataHotel!'s pet collection has "NULL" as the city (and one wrong state) for a few hotels; the city is in the hotel's own name.
+const PLACE_FIX = { 6241: { city: "Greenville" }, 6331: { city: "Jiuzhaigou", region: "Sichuan" }, 6989: { city: "Zadar" }, 7023: { city: "Bratislava" } };
+for (const h of COLL.hotels) {
+  if (PLACE_FIX[h.id]) Object.assign(h, PLACE_FIX[h.id]);
+  if (/^(null|none|undefined)?$/i.test(String(h.city || "").trim())) h.city = "";
+}
 // Pet-friendly hotels added at the client's request that WhataHotel!'s collection page doesn't list yet (scripts/pet-extra.json).
 const EXTRA = existsSync(join(root, "scripts/pet-extra.json")) ? JSON.parse(read("scripts/pet-extra.json")).hotels : [];
 const EXTRA_PHOTO = {};
