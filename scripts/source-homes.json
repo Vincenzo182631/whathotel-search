@@ -2777,5 +2777,29 @@
   "collection": "The Signature Collection",
   "city": "Providenciales",
   "country": "Turks and Caicos Islands"
+ },
+ {
+  "id": 7208,
+  "slug": "jumeirah-muscat-bay",
+  "name": "Jumeirah Muscat Bay",
+  "collection": "Jumeirah Hotels under The Jumeirah Passport to Luxury Program",
+  "city": "Muscat",
+  "country": "Oman"
+ },
+ {
+  "id": 7209,
+  "slug": "jumeirah-gulf-of-bahrain-resort-spa",
+  "name": "Jumeirah Gulf of Bahrain Resort & Spa",
+  "collection": "Jumeirah Hotels under The Jumeirah Passport to Luxury Program",
+  "city": "Manama",
+  "country": "Bahrain"
+ },
+ {
+  "id": 7210,
+  "slug": "jumeirah-maldives-olhahali-island",
+  "name": "Jumeirah Maldives Olhahali Island",
+  "collection": "Jumeirah Hotels under The Jumeirah Passport to Luxury Program",
+  "city": "Male",
+  "country": "Maldives"
  }
 ]

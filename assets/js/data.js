@@ -48,14 +48,14 @@ window.WAH_REGIONS = [
     "label": "Middle East & Africa",
     "blurb": "Desert residences & island villas across the region.",
     "scene": "desert",
-    "count": 26
+    "count": 28
   },
   {
     "key": "pacific",
     "label": "Pacific & Indian Ocean",
     "blurb": "Overwater villas & island residences on remote lagoons.",
     "scene": "beach",
-    "count": 14
+    "count": 15
   }
 ];
 window.WAH_BRANDS = [
@@ -92,6 +92,10 @@ window.WAH_BRANDS = [
     "count": 11
   },
   {
+    "label": "Jumeirah",
+    "count": 11
+  },
+  {
     "label": "Luxury Collection",
     "count": 10
   },
@@ -102,10 +106,6 @@ window.WAH_BRANDS = [
   {
     "label": "St. Regis",
     "count": 10
-  },
-  {
-    "label": "Jumeirah",
-    "count": 8
   },
   {
     "label": "Small Luxury Hotels",
@@ -2414,6 +2414,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 7209,
+    "url": "https://whatahotel.com/hotels/7209/jumeirah-gulf-of-bahrain-resort-spa.html",
+    "name": "Jumeirah Gulf of Bahrain Resort & Spa",
+    "loc": "Manama, Bahrain",
+    "city": "Manama",
+    "country": "Bahrain",
+    "region": "Middle East & Africa",
+    "regionKey": "mea",
+    "collection": "Jumeirah Hotels",
+    "brand": "Jumeirah",
+    "scene": "desert",
+    "blurb": "In Manama, Bahrain.",
+    "featured": false
+  },
+  {
     "id": 4664,
     "url": "https://whatahotel.com/hotels/4664/jumeirah-living-guangzhou.html",
     "name": "Jumeirah Living Guangzhou",
@@ -2429,6 +2444,21 @@ window.WAH_PROPERTIES = [
     "featured": false
   },
   {
+    "id": 7210,
+    "url": "https://whatahotel.com/hotels/7210/jumeirah-maldives-olhahali-island.html",
+    "name": "Jumeirah Maldives Olhahali Island",
+    "loc": "Male, Maldives",
+    "city": "Male",
+    "country": "Maldives",
+    "region": "Pacific & Indian Ocean",
+    "regionKey": "pacific",
+    "collection": "Jumeirah Hotels",
+    "brand": "Jumeirah",
+    "scene": "tropical",
+    "blurb": "In Male, Maldives.",
+    "featured": false
+  },
+  {
     "id": 2753,
     "url": "https://whatahotel.com/hotels/2753/jumeirah-mallorca.html",
     "name": "Jumeirah Mallorca",
@@ -2441,6 +2471,21 @@ window.WAH_PROPERTIES = [
     "brand": "Jumeirah",
     "scene": "beach",
     "blurb": "In Mallorca, Spain.",
+    "featured": false
+  },
+  {
+    "id": 7208,
+    "url": "https://whatahotel.com/hotels/7208/jumeirah-muscat-bay.html",
+    "name": "Jumeirah Muscat Bay",
+    "loc": "Muscat, Oman",
+    "city": "Muscat",
+    "country": "Oman",
+    "region": "Middle East & Africa",
+    "regionKey": "mea",
+    "collection": "Jumeirah Hotels",
+    "brand": "Jumeirah",
+    "scene": "desert",
+    "blurb": "In Muscat, Oman.",
     "featured": false
   },
   {

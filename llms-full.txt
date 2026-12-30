@@ -1,6 +1,6 @@
 # WhataHotel! Homes — full collection
 
-> Every property on https://pro.whatahotel.com/homes (385 total): 343 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-30 from the page data.
+> Every property on https://pro.whatahotel.com/homes (388 total): 346 hotels and resorts with villas, residences and homes, and 42 Mandarin Oriental Exceptional Homes (not bookable online; availability on request via the page's Request Availability form). Generated 2026-12-30 from the page data.
 
 ## North America (98)
 
@@ -501,7 +501,11 @@
 - [JW Marriott Phu Quoc Emerald Bay Resort & Spa](https://whatahotel.com/hotels/3870/jw-marriott-phu-quoc-emerald-bay-resort-spa.html): Phu Quoc, Vietnam — JW Marriott
 - [Regent Phu Quoc](https://whatahotel.com/hotels/4751/regent-phu-quoc.html): Phu Quoc, Vietnam — Regent
 
-## Middle East & Africa (26)
+## Middle East & Africa (28)
+
+### Bahrain
+
+- [Jumeirah Gulf of Bahrain Resort & Spa](https://whatahotel.com/hotels/7209/jumeirah-gulf-of-bahrain-resort-spa.html): Manama, Bahrain — Jumeirah
 
 ### Egypt
 
@@ -515,6 +519,10 @@
 
 - [Mandarin Oriental, Marrakech](https://whatahotel.com/hotels/6194/mandarin-oriental-marrakech.html): Marrakech, Morocco — Mandarin Oriental
 - [Royal Mansour Marrakech](https://whatahotel.com/hotels/2378/royal-mansour-marrakech-.html): Marrakech, Morocco — Leading Hotels of the World
+
+### Oman
+
+- [Jumeirah Muscat Bay](https://whatahotel.com/hotels/7208/jumeirah-muscat-bay.html): Muscat, Oman — Jumeirah
 
 ### Qatar
 
@@ -556,7 +564,7 @@
 - [The Abu Dhabi EDITION](https://whatahotel.com/hotels/3468/the-abu-dhabi-edition.html): Abu Dhabi, United Arab Emirates — EDITION
 - [The Biltmore Hotel Villas](https://whatahotel.com/hotels/7006/the-biltmore-hotel-villas.html): Dubai, United Arab Emirates — Leading Hotels of the World
 
-## Pacific & Indian Ocean (14)
+## Pacific & Indian Ocean (15)
 
 ### Australia
 
@@ -578,6 +586,7 @@
 
 - [Alila Kothaifaru Maldives](https://whatahotel.com/hotels/6150/alila-kothaifaru-maldives.html): Maldives — Hyatt
 - [Conrad Maldives Rangali Island](https://whatahotel.com/hotels/4132/conrad-maldives-rangali-island.html): Maldives — Hilton
+- [Jumeirah Maldives Olhahali Island](https://whatahotel.com/hotels/7210/jumeirah-maldives-olhahali-island.html): Male, Maldives — Jumeirah
 - [JW Marriott Maldives Resort & Spa](https://whatahotel.com/hotels/3890/jw-marriott-maldives-resort-spa-.html): Maldives — JW Marriott
 - [One&Only Reethi Rah](https://whatahotel.com/hotels/1399/one-only-reethi-rah.html): Maldives — One&Only
 - [Park Hyatt Maldives Hadahaa](https://whatahotel.com/hotels/3449/park-hyatt-maldives-hadahaa.html): Maldives — Hyatt

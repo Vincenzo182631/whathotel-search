@@ -53,7 +53,7 @@ const REGION_OF = {
   "Japan": "Asia", "Cambodia": "Asia", "Philippines": "Asia", "Malaysia": "Asia",
   "India": "Asia", "Singapore": "Asia",
   "United Arab Emirates": "Middle East & Africa", "Qatar": "Middle East & Africa",
-  "Saudi Arabia": "Middle East & Africa", "Egypt": "Middle East & Africa",
+  "Saudi Arabia": "Middle East & Africa", "Oman": "Middle East & Africa", "Bahrain": "Middle East & Africa", "Egypt": "Middle East & Africa",
   "Seychelles": "Middle East & Africa", "Mauritius": "Middle East & Africa",
   "Morocco": "Middle East & Africa", "South Africa": "Middle East & Africa",
   "Tanzania": "Middle East & Africa",
